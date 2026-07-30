@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://internationallearnquranacademy.github.io/sitemap.xml

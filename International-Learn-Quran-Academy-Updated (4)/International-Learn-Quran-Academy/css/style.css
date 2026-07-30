@@ -1,0 +1,110 @@
+/* ==========================================================================
+   International Learn Quran Academy - Custom Style Sheet
+   ========================================================================== */
+
+/* --- 1. Core Defaults & Smooth Scroll --- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+/* --- 2. Custom Keyframe Animations --- */
+/* Slider Ken Burns Effect */
+@keyframes kenburns {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.05);
+    }
+}
+
+.ken-burns {
+    animation: kenburns 12s ease-out infinite alternate;
+}
+
+/* Fade In for Tabs and Modals */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- 3. JavaScript Views & Component States --- */
+/* Page Views Control */
+.page-view {
+    transition: opacity 0.3s ease-in-out;
+}
+
+.page-view.hidden {
+    display: none;
+    opacity: 0;
+}
+
+/* Testimonial Slider States */
+.testimonial-slide {
+    display: none;
+    opacity: 0;
+}
+
+.testimonial-slide.active {
+    display: block;
+    animation: fadeIn 0.6s ease-in-out forwards;
+}
+
+/* --- 4. Custom Utilities & Interactive UI --- */
+/* Navigation Dropdown Hover Transition Support */
+.group:hover .group-hover\:visible {
+    visibility: visible;
+}
+
+.group:hover .group-hover\:opacity-100 {
+    opacity: 1;
+}
+
+/* Form Input Focus Enhancement */
+input:focus, select:focus {
+    box-shadow: 0 0 0 3px rgba(179, 134, 52, 0.2); /* Light primary gold glow */
+}
+
+/* Floating WhatsApp Button Pulse Effect */
+@keyframes pulse-subtle {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.animate-bounce:hover {
+    animation: pulse-subtle 1s infinite ease-in-out;
+}
+
+/* --- 5. Custom Scrollbar Styling (Optional but Premium) --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F8F9FA; 
+}
+
+::-webkit-scrollbar-thumb {
+    background: #B38634; 
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9A7224; 
+}
